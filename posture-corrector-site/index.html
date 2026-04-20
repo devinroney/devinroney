@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Premium adjustable posture corrector brace for men and women. Relieve back pain, improve posture, and build confidence." />
+<title>PostureFix Pro — Adjustable Posture Corrector Brace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="#" class="logo">
+      <span class="logo-mark">P</span>
+      <span class="logo-text">PostureFix<em>Pro</em></span>
+    </a>
+    <nav class="main-nav">
+      <a href="#benefits">Benefits</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.5 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="product-section">
+    <div class="container product-grid">
+
+      <div class="gallery">
+        <div class="main-image">
+          <img id="mainImage" src="images/product-1.jpg" alt="PostureFix Pro posture corrector worn by a man" />
+          <span class="badge">Best Seller</span>
+        </div>
+        <div class="thumbs" id="thumbs">
+          <button class="thumb active" data-src="images/product-1.jpg"><img src="images/product-1.jpg" alt="Back view" /></button>
+          <button class="thumb" data-src="images/product-2.jpg"><img src="images/product-2.jpg" alt="Detail view" /></button>
+          <button class="thumb" data-src="images/product-3.jpg"><img src="images/product-3.jpg" alt="Product flat" /></button>
+          <button class="thumb" data-src="images/product-4.jpg"><img src="images/product-4.jpg" alt="Front view" /></button>
+          <button class="thumb" data-src="images/product-5.jpg"><img src="images/product-5.jpg" alt="Men and women fit" /></button>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <p class="eyebrow">Unisex · Adjustable Brace</p>
+        <h1>PostureFix Pro — Adjustable Posture Corrector</h1>
+        <div class="rating">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="rating-score">4.9</span>
+          <a href="#reviews" class="rating-count">(2,438 reviews)</a>
+        </div>
+
+        <div class="price-block">
+          <span class="price-current">$39.99</span>
+          <span class="price-old">$79.99</span>
+          <span class="price-save">Save 50%</span>
+        </div>
+
+        <p class="short-desc">
+          Breathable, ergonomic brace that gently pulls your shoulders back and aligns your spine.
+          Wear it under or over your clothes — at home, at work, or during light activity.
+        </p>
+
+        <div class="option-group">
+          <div class="option-label">
+            <span>Color</span>
+            <span class="option-value" id="colorValue">Classic Black</span>
+          </div>
+          <div class="swatches" id="swatches">
+            <button class="swatch active" data-color="Classic Black" style="--sw:#111"></button>
+            <button class="swatch" data-color="Storm Grey" style="--sw:#5a5a5a"></button>
+            <button class="swatch" data-color="Nude Beige" style="--sw:#d8b998"></button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <div class="option-label">
+            <span>Size</span>
+            <button class="size-guide-btn" type="button" id="sizeGuideBtn">Size Guide</button>
+          </div>
+          <div class="sizes" id="sizes">
+            <button class="size" data-size="S">S</button>
+            <button class="size" data-size="M">M</button>
+            <button class="size" data-size="L">L</button>
+            <button class="size" data-size="XL">XL</button>
+            <button class="size" data-size="2XL">2XL</button>
+            <button class="size" data-size="3XL">3XL</button>
+            <button class="size" data-size="4XL">4XL</button>
+          </div>
+          <p class="size-hint" id="sizeHint">Please select a size.</p>
+        </div>
+
+        <div class="option-group qty-row">
+          <div class="option-label"><span>Quantity</span></div>
+          <div class="qty">
+            <button class="qty-btn" id="qtyMinus" aria-label="Decrease">−</button>
+            <input id="qtyInput" type="number" value="1" min="1" max="10" />
+            <button class="qty-btn" id="qtyPlus" aria-label="Increase">+</button>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" id="addToCart">Add to Cart — <span id="totalPrice">$39.99</span></button>
+          <button class="btn btn-secondary" id="buyNow">Buy Now</button>
+        </div>
+
+        <ul class="trust-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13l5 5v5h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+            Free shipping over $50
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+            30-day money-back guarantee
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
+            Orthopedist recommended
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits" id="benefits">
+    <div class="container">
+      <p class="eyebrow centered">Why PostureFix Pro</p>
+      <h2 class="section-title">Built to straighten your back — not your day.</h2>
+      <div class="benefit-grid">
+        <div class="benefit">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 9l7-6 7 6M5 15l7 6 7-6"/></svg>
+          </div>
+          <h3>Instant Alignment</h3>
+          <p>Dual-cross support pulls your shoulders back and opens your chest in seconds.</p>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h4l2-7 4 14 2-7h4"/></svg>
+          </div>
+          <h3>Less Back Pain</h3>
+          <p>Relieves pressure on the lower back and neck by restoring natural spinal curvature.</p>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+          </div>
+          <h3>Breathable Mesh</h3>
+          <p>Ventilated panels keep you cool — wear it for hours without sweat or chafing.</p>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16v10H4z"/><path d="M8 7V4h8v3"/></svg>
+          </div>
+          <h3>Fully Adjustable</h3>
+          <p>Seven sizes from S to 4XL with Velcro straps that fit chests 28" to 55".</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works" id="how-it-works">
+    <div class="container steps">
+      <p class="eyebrow centered">How It Works</p>
+      <h2 class="section-title">Three steps to stand taller.</h2>
+      <ol class="step-list">
+        <li>
+          <span class="step-num">01</span>
+          <h3>Slip it on</h3>
+          <p>Put it on like a backpack and close the front strap around your waist.</p>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>Adjust for comfort</h3>
+          <p>Tighten or loosen the side Velcro straps until you feel gentle, even support.</p>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>Wear & retrain</h3>
+          <p>Start with 20–30 minutes a day. Most users feel a difference in the first week.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <p class="eyebrow centered">Real Results</p>
+      <h2 class="section-title">Loved by 50,000+ customers worldwide.</h2>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <h4>“I stopped slouching at my desk.”</h4>
+          <p>After years of hunching over my laptop, I can feel my shoulders opening up. The mesh is actually breathable — I forget I'm wearing it.</p>
+          <footer>— Marcus T., verified buyer · Size XL</footer>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <h4>“Lower back pain: gone.”</h4>
+          <p>I'm a nurse on 12-hour shifts. This brace gave me relief by day three. I ordered one for my husband too.</p>
+          <footer>— Priya S., verified buyer · Size M</footer>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <h4>“Finally, a 4XL that fits.”</h4>
+          <p>So many posture braces stop at XL. This one actually fits me well and the straps don't dig in. Huge thank-you.</p>
+          <footer>— Dwayne R., verified buyer · Size 4XL</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <p class="eyebrow centered">Questions</p>
+      <h2 class="section-title">Everything you wanted to know.</h2>
+      <div class="faq-list">
+        <details>
+          <summary>How long should I wear it each day?</summary>
+          <p>Start with 20–30 minutes and gradually work up to 1–2 hours. The brace is a training aid — your muscles should do the work, not the strap.</p>
+        </details>
+        <details>
+          <summary>Can I wear it under clothing?</summary>
+          <p>Yes. The low-profile mesh design fits comfortably under a t-shirt or button-down.</p>
+        </details>
+        <details>
+          <summary>How do I pick the right size?</summary>
+          <p>Measure around the fullest part of your chest, just under the armpits. Use the size guide above — when in doubt, size up for comfort.</p>
+        </details>
+        <details>
+          <summary>Is it machine washable?</summary>
+          <p>Hand-wash with mild soap in cold water and air dry. Do not tumble dry — heat can damage the support panels.</p>
+        </details>
+        <details>
+          <summary>What if it doesn't work for me?</summary>
+          <p>Return it within 30 days for a full refund, no questions asked. We only win when you stand taller.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Size Guide Modal -->
+<div class="modal" id="sizeGuideModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="sizeGuideTitle">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <h3 id="sizeGuideTitle">Size Guide</h3>
+    <p class="modal-intro">Measure around the fullest part of your chest, just under the armpits.</p>
+    <table class="size-table">
+      <thead>
+        <tr><th>Size</th><th>Chest</th><th>Recommended Weight</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>S</td><td>28"–31" (71–79 cm)</td><td>90–115 lb</td></tr>
+        <tr><td>M</td><td>32"–35" (81–89 cm)</td><td>116–145 lb</td></tr>
+        <tr><td>L</td><td>36"–39" (91–99 cm)</td><td>146–175 lb</td></tr>
+        <tr><td>XL</td><td>40"–43" (102–109 cm)</td><td>176–210 lb</td></tr>
+        <tr><td>2XL</td><td>44"–47" (112–119 cm)</td><td>211–245 lb</td></tr>
+        <tr><td>3XL</td><td>48"–51" (122–130 cm)</td><td>246–285 lb</td></tr>
+        <tr><td>4XL</td><td>52"–55" (132–140 cm)</td><td>286–330 lb</td></tr>
+      </tbody>
+    </table>
+    <p class="modal-tip">Between sizes? Size up for more coverage; size down for a firmer pull.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#" class="logo logo-footer">
+        <span class="logo-mark">P</span>
+        <span class="logo-text">PostureFix<em>Pro</em></span>
+      </a>
+      <p class="footer-tag">Stand taller. Feel better. Live better.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul><li><a href="#">Posture Corrector</a></li><li><a href="#">Lumbar Support</a></li><li><a href="#">Accessories</a></li></ul>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <ul><li><a href="#">Contact</a></li><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li></ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p class="small">Get 10% off your first order.</p>
+      <form class="news-form" onsubmit="event.preventDefault(); this.reset(); alert('Thanks! Check your inbox.');">
+        <input type="email" placeholder="you@email.com" required />
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <small>© 2026 PostureFix Pro. All rights reserved.</small>
+    <small>Not a medical device. Consult your physician for chronic pain.</small>
+  </div>
+</footer>
+
+<div class="toast" id="toast" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
